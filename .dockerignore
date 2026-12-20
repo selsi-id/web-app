@@ -1,4 +1,9 @@
+.git
+.env
+.env.*
+.vercel
 .react-router
 build
+dist
 node_modules
 README.md
