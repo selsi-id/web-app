@@ -1,0 +1,5 @@
+/* Pointing to /public/fonts/ */
+@font-face {
+    font-family: 'Rubik';
+    src: url('/public/fonts/');
+}
